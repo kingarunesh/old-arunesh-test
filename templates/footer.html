@@ -1,3 +1,74 @@
-<footer class="main-footer">
-    <h1>Footer</h1>
+{% load static %}
+
+<footer class="footer bg-dark text-light">
+    <div class="container py-4">
+        <div class="row">
+            <!-- Brand/Logo column 
+            <div class="col-md-4 mb-3">
+                <a href="#" class="d-flex align-items-center link-light text-decoration-none mb-2">
+                    <img src="{% static 'img/alogo.png' %}" alt="Brand logo" width="40" height="40" />
+                    <span class="fs-5 ms-2">MyBrand</span>
+                </a>
+                <p class="small mb-0">&copy; 2025 MyBrand</p>
+            </div>
+            -->
+
+            <!-- Navigation links column -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-light">Menu</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </div>
+
+            <!-- Legal/support links column -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-light">Support</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms &amp; Conditions</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <!--NOTE :          social media                 -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-light">Follow Us</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+                            <i class="bi bi-facebook" style="font-size: 24px; color: #1877f2"></i> Facebook
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+                            <i class="bi bi-instagram" style="font-size: 24px; color: #e4405f"></i> Instagram
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+                            <i class="bi bi-twitter-x" style="font-size: 24px; color: #000000"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+                            <i class="bi bi-linkedin" style="font-size: 24px; color: #0a66c2"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+                            <i class="bi bi-youtube" style="font-size: 24px; color: #ff0000"></i> YouTube
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Divider -->
+        <hr class="border-top border-light my-4" />
+        <!-- Copyright -->
+        <div class="text-center small text-light">&copy; 2025 MyBrand. All rights reserved.</div>
+    </div>
 </footer>

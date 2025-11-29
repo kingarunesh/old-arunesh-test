@@ -48,7 +48,15 @@
 }
 
 /*SECTION :                         footer                                   */
-.main-footer {
-    background-color: red;
-    padding: 2rem;
+/* Custom CSS for smooth link hover */
+.footer a {
+    color: #adb5bd; /* muted gray */
+    transition: color 0.3s ease;
+    text-decoration: none;
 }
+.footer a:hover {
+    color: #ffffff; /* lighten to white */
+    text-decoration: none;
+}
+
+/*SECTION :                         icons color                                   */
