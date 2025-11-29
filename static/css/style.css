@@ -1,0 +1,25 @@
+/*SECTION :                         contact hero                                   */
+
+/* Dark overlay for readability */
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45); /* adjust for darker/lighter */
+}
+
+.contact-hero .content {
+    position: relative;
+    z-index: 2;
+    color: #fff !important; /* makes text readable */
+}
+
+.contact-hero .content .text-muted {
+    color: #eaeaea !important; /* lighter muted text */
+}
+
+/*SECTION :                         footer                                   */
+.main-footer {
+    background-color: red;
+    padding: 2rem;
+}

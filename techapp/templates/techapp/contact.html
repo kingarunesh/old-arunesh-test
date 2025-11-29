@@ -1,25 +1,78 @@
 {% extends "base.html" %}
-
 <!---->
-
+{% load static %}
+<!---->
 {% block title %}{{browser_title}}{% endblock title %}
-
 <!---->
 
 {% block content %}
 
-<div class="container">
-    <h1>Contact Page</h1>
+<!-- Contact Page Hero Section -->
+<section
+    class="py-5 py-lg-6 position-relative"
+    style="background: url('{% static 'img/contact-us.jpg' %}') center/cover no-repeat"
+>
+    <!-- Overlay -->
+    <div style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.45)"></div>
 
-    <form action="" method="post">
-        {% csrf_token %}
+    <!-- Content -->
+    <div class="container position-relative text-white">
+        <div class="row align-items-center">
+            <!-- Text Content -->
+            <div class="col-lg-7">
+                <p class="text-uppercase small fw-semibold mb-2">Get in touch</p>
 
-        <!---->
+                <h1 class="display-5 fw-bold mb-3">Let’s talk about your next project</h1>
 
-        {{form}}
+                <p class="lead mb-4">
+                    Have a question, a project idea, or just want to say hi? Fill out the form below and we’ll get back to you as
+                    soon as possible.
+                </p>
 
-        <input type="submit" value="Submit" class="btn btn-primary" />
-    </form>
-</div>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#contact-form" class="btn btn-light btn-lg px-4">Contact Now</a>
+                    <a href="mailto:hello@example.com" class="btn btn-outline-light btn-lg">Email us directly</a>
+                </div>
+
+                <div class="d-flex flex-wrap gap-4 mt-4 small">
+                    <div>
+                        <div class="fw-semibold">Response time</div>
+                        <div>Within 24 hours</div>
+                    </div>
+
+                    <div>
+                        <div class="fw-semibold">Support</div>
+                        <div>Mon – Sat · 9AM – 7PM</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="col-lg-5 mt-4 mt-lg-0">
+                <div class="p-4 p-lg-5 bg-white shadow-sm rounded-4 h-100 d-flex flex-column justify-content-center">
+                    <h2 class="h5 fw-semibold mb-3">Contact details</h2>
+
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong>Email:</strong> hello@example.com</li>
+                        <li class="mb-2"><strong>Phone:</strong> +91 12345 67890</li>
+                        <li class="mb-2"><strong>Address:</strong> 123, Some Street, Bengaluru, India</li>
+                    </ul>
+
+                    <p class="small text-muted mt-3 mb-0">Prefer forms? Scroll down and use the contact form below.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contact-form" class="py-5">
+    <div class="container">
+        <form action="" method="post">
+            {% csrf_token %} {{form}}
+            <input type="submit" value="Submit" class="btn btn-primary" />
+        </form>
+    </div>
+</section>
 
 {% endblock content %}
