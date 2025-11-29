@@ -6,7 +6,7 @@ class ContactMessageForm(forms.ModelForm):
     class Meta:
         model = ContactMessage
 
-        # Fields that user will fill
+        # Only customer fields (IMPORTANT)
         fields = [
             "full_name",
             "email",
@@ -15,7 +15,6 @@ class ContactMessageForm(forms.ModelForm):
             "message",
         ]
 
-        # Optional: nicer labels
         labels = {
             "full_name": "Full Name",
             "email": "Email Address",
@@ -24,7 +23,6 @@ class ContactMessageForm(forms.ModelForm):
             "message": "Message",
         }
 
-        # Optional: custom widgets for better UI
         widgets = {
             "full_name": forms.TextInput(attrs={
                 "class": "form-control",
@@ -40,11 +38,13 @@ class ContactMessageForm(forms.ModelForm):
             }),
             "company": forms.TextInput(attrs={
                 "class": "form-control",
-                "placeholder": "Company / Organization (optional)",
+                "placeholder": "Company (optional)",
             }),
             "message": forms.Textarea(attrs={
                 "class": "form-control",
                 "rows": 4,
-                "placeholder": "Write your message here...",
+                "placeholder": "Write your message...",
             }),
         }
+
+

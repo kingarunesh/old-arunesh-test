@@ -22,10 +22,22 @@ def contact_page_view(request):
         form = ContactMessageForm(request.POST)
         if form.is_valid():
             obj = form.save(commit=False)
+
+            #! Auto system data
             ip, os, browser = get_user_info(request)
             obj.ip_address = ip
             obj.operating_system = os
             obj.browser = browser
+
+            #! Admin fields must stay empty (IMPORTANT)
+            # obj.is_reviewed = False
+            # obj.contact_with_customer = False
+            # obj.lead_status = "new"
+            # obj.is_interested = False
+            # obj.team_notes = None
+            # obj.contacted_at = None
+            # obj.assigned_to = None
+
             obj.save()
             return redirect("contact_page")  # or wherever
     else:

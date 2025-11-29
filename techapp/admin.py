@@ -1,5 +1,4 @@
 from django.contrib import admin
-
 from techapp.models import ContactMessage
 
 
@@ -9,11 +8,19 @@ class ContactMessageAdmin(admin.ModelAdmin):
         "full_name",
         "email",
         "mobile",
-        "company",
-        "ip_address",
-        "browser",
-        "operating_system",
+        "lead_status",
+        "assigned_to",
+        "is_interested",
+        "contact_with_customer",
+        "is_reviewed",
         "created_at",
+    )
+
+    list_filter = (
+        "lead_status",
+        "assigned_to",
+        "is_interested",
+        "contact_with_customer",
     )
 
     search_fields = (
@@ -21,22 +28,11 @@ class ContactMessageAdmin(admin.ModelAdmin):
         "email",
         "mobile",
         "company",
-        "ip_address",
-        "browser",
-        "operating_system",
-    )
-
-    list_filter = (
-        "browser",
-        "operating_system",
-        "created_at",
     )
 
     readonly_fields = (
+        "created_at",
         "ip_address",
         "browser",
         "operating_system",
-        "created_at",
     )
-
-    ordering = ("-created_at",)
